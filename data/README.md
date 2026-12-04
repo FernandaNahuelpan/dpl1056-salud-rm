@@ -11,7 +11,7 @@ Este directorio documenta el origen, estructura y licencias de los datos utiliza
 
 2. **OpenStreetMap (OSM) - Infraestructura Asistencial RM**
    - **Extracción:** API Overpass.
-   - **Etiquetas utilizadas:** `amenity=hospital`, `amenity=clinic`, `amenity=doctors`, `amenity=pharmacy`.
+   - **Etiquetas utilizadas:** `amenity=clinic`, `healthcare=centre`.
    - **Licencia:** Open Database License (ODbL).
    - **Fecha de extracción:** 2026-12-04.
 
