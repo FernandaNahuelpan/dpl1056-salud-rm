@@ -56,3 +56,19 @@ Para ejecutar localmente: `pip install -r requirements.txt` y abrir `notebooks/E
 | <<Maira Carvacho (@MairaCarvacho)>> | <<B3>> | #<<n>> <<título>> |
 
 **Uso de IA generativa:** <<Gemini)>> — <<propósito: explicar y orientar el flujo de Git, revisar plantillas de documentación, correcciones de errores frecuentes o cambios en archivos originales>>. Las decisiones analíticas y de diseño son del equipo.
+
+## Distribución de Responsabilidades y Mejoras Visuales (E2)
+
+El desarrollo del proyecto se estructura mediante ramas por funcionalidad (*feature branches*), Pull Requests con revisión por pares obligatoria y vinculación formal a Issues:
+
+| Integrante | Issue Asignado | Rama de Trabajo | Tarea Analítica / Entregable |
+| :--- | :--- | :--- | :--- |
+| **Fernanda Nahuelpan** | `#1` *(Cerrado)* | `refactor/carga-datos-y-respaldos` | Arquitectura de datos: carga modularizada (`src/carga_datos.py`), respaldos CSV, perfil de calidad WDI/OSM y documentación en `data/README.md`. |
+| **Carla Sanhueza** | `#2` *(En progreso)* | `feat/ecdf-distribucion-b1` | **Mejora B1 (Distribución):** Reemplazo de histogramas por curvas ECDF y percentiles anotados para la brecha de esperanza de vida regional. |
+| **Maira** | `#3` *(Pendiente)* | `feat/dispersion-gasto-salud-b2` | **Mejora B2 (Relación):** Scatter plot con curvas de tendencia no lineal y rendimientos decrecientes entre gasto en salud y resultados sanitarios. |
+| **Constanza** | `#4` *(Pendiente)* | `feat/series-temporales-b3` | **Mejora B3 (Evolución temporal):** Series de tiempo con bandas de dispersión regional y anotación del quiebre estructural 2019-2021. |
+
+### Flujo de Trabajo y Control de Calidad
+1. **Protección de rama:** La rama `main` exige aprobación formal de al menos un revisor por PR.
+2. **Convención de commits:** Se utiliza *Conventional Commits* (`feat:`, `fix:`, `docs:`, `refactor:`).
+3. **Limpieza de notebooks:** Antes de cada commit, los archivos `.ipynb` deben reiniciarse y limpiarse de salidas pesadas (`Clear All Outputs`) para preservar la reproducibilidad y legibilidad del historial.
