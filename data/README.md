@@ -1,12 +1,19 @@
-# Datos del proyecto
+# Respaldo y Reproducibilidad de Datos (E1/E2)
 
-Respaldos CSV usados **solo si las APIs no responden** (se declara en el notebook).
+Este directorio documenta el origen, estructura y licencias de los datos utilizados en el análisis de salud metropolitana.
 
-| Archivo | Fuente | Licencia | Fecha de descarga | Cómo regenerarlo |
-|---|---|---|---|---|
-| `wdi_global_respaldo.csv` | Banco Mundial, World Development Indicators (API v2) | CC BY 4.0 | <<AAAA-MM-DD>> | Ejecutar la sección «Datos» del notebook `notebooks/E1.ipynb` con `USAR_RESPALDO = False`; la función de carga guarda el CSV. |
-| `osm_rm_respaldo.csv` | OpenStreetMap vía Overpass API | ODbL · © colaboradores de OpenStreetMap | <<AAAA-MM-DD>> | Ejecutar la consulta Overpass QL final del notebook (categoría: <<clave=valor>>, Región Metropolitana). |
+## Fuentes de Datos
 
-Notas:
-- Los datos conservan la licencia de su fuente; la licencia MIT del repositorio cubre solo el código.
-- Ningún archivo supera 10 MB.
+1. **World Development Indicators (WDI) - Banco Mundial**
+   - **Indicadores:** SP.DYN.LE00.IN (Esperanza de vida), SH.XPD.CHEX.GD.ZS (Gasto en salud % PIB), NY.GDP.PCAP.PP.CD (PIB per cápita PPA).
+   - **Licencia:** Creative Commons Attribution 4.0 International (CC BY 4.0).
+   - **Fecha de extracción:** 2026-12-04.
+
+2. **OpenStreetMap (OSM) - Infraestructura Asistencial RM**
+   - **Extracción:** API Overpass.
+   - **Etiquetas utilizadas:** `amenity=hospital`, `amenity=clinic`, `amenity=doctors`, `amenity=pharmacy`.
+   - **Licencia:** Open Database License (ODbL).
+   - **Fecha de extracción:** 2026-12-04.
+
+## Procedimiento de Regeneración
+Para reproducir la descarga y actualización de las consultas en caché, ejecutar las funciones modularizadas en `src/carga_datos.py` o regenerar las celdas correspondientes en `notebooks/E1.ipynb`.
