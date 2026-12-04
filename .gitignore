@@ -1,0 +1,26 @@
+# Caché de las APIs (se regenera al ejecutar el notebook)
+cache_wdi/
+datos/
+cache/
+*.json.cache
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secretos
+.env
+*.key
+
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Descargas auxiliares de Colab
+figures.zip
