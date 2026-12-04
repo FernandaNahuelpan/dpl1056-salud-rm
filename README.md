@@ -50,8 +50,9 @@ Para ejecutar localmente: `pip install -r requirements.txt` y abrir `notebooks/E
 
 | Integrante | Rol | Pull requests principales |
 |---|---|---|
-| <<Nombre 1 (@usuario)>> | <<rol>> | #<<n>> <<título>> |
-| <<Nombre 2 (@usuario)>> | <<rol>> | #<<n>> <<título>> |
-| <<Nombre 3 (@usuario)>> | <<rol>> | #<<n>> <<título>> |
+| <<Fernanda Nahuelpán (@FernandaNahuelpan)>> | <<Creador del repositorio #1>> | #<<n>> <<título>> |
+| <<Carla Sanhueza (@carlasanhueza )>> | <<B1>> | #<<n>> <<título>> |
+| <<Constanza Medina (@constanzalaramedina)>> | <<B2>> | #<<n>> <<título>> |
+| <<Maira Carvacho (@MairaCarvacho)>> | <<B3>> | #<<n>> <<título>> |
 
-**Uso de IA generativa:** <<herramienta, p. ej. Claude (Anthropic)>> — <<propósito: p. ej. explicar el flujo de Git y revisar plantillas de documentación>>. Las decisiones analíticas y de diseño son del equipo.
+**Uso de IA generativa:** <<Gemini)>> — <<propósito: explicar y orientar el flujo de Git, revisar plantillas de documentación, correcciones de errores frecuentes o cambios en archivos originales>>. Las decisiones analíticas y de diseño son del equipo.
