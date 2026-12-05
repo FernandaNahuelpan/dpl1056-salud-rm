@@ -1,19 +1,20 @@
-# Respaldo y Reproducibilidad de Datos (E1/E2)
+# Respaldo de Datos (`data/`)
 
-Este directorio documenta el origen, estructura y licencias de los datos utilizados en el análisis de salud metropolitana.
+Este directorio almacena copias estaticas en formato CSV (< 10 MB) extraidas desde las APIs publicas utilizadas en el analisis, asegurando su reproducibilidad incluso ante interrupciones temporales de los servicios externos.
 
-## Fuentes de Datos
+## Archivos incluidos
 
-1. **World Development Indicators (WDI) - Banco Mundial**
-   - **Indicadores:** SP.DYN.LE00.IN (Esperanza de vida), SH.XPD.CHEX.GD.ZS (Gasto en salud % PIB), NY.GDP.PCAP.PP.CD (PIB per cápita PPA).
-   - **Licencia:** Creative Commons Attribution 4.0 International (CC BY 4.0).
-   - **Fecha de extracción:** 2026-12-04.
+| Archivo | Fuente | Licencia | Fecha de descarga | Registros |
+| :--- | :--- | :--- | :--- | :--- |
+| `wdi_esperanza_vida_2022.csv` | Banco Mundial — World Development Indicators (`SP.DYN.LE00.IN`) | CC BY 4.0 | 2026-12-05 | 261 filas |
+| `osm_centros_salud_rm.csv` | OpenStreetMap via Overpass API (`amenity=clinic`, `healthcare=centre`, RM) | ODbL 1.0 | 2026-12-05 | 476 filas |
 
-2. **OpenStreetMap (OSM) - Infraestructura Asistencial RM**
-   - **Extracción:** API Overpass.
-   - **Etiquetas utilizadas:** `amenity=clinic`, `healthcare=centre`.
-   - **Licencia:** Open Database License (ODbL).
-   - **Fecha de extracción:** 2026-12-04.
+## Como regenerar los archivos
 
-## Procedimiento de Regeneración
-Para reproducir la descarga y actualización de las consultas en caché, ejecutar las funciones modularizadas en `src/carga_datos.py` o regenerar las celdas correspondientes en `notebooks/E1.ipynb`.
+Desde la raiz del repositorio, con las dependencias de `requirements.txt` instaladas, ejecutar:
+
+```bash
+python3 src/carga_datos.py
+```
+
+El script utiliza `consultar_api()` con cache local y reintentos automaticos para descargar nuevamente ambas fuentes y sobrescribir los respaldos CSV en esta carpeta.
