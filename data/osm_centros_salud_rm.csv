@@ -1,0 +1,477 @@
+osm_id,tipo_osm,nombre,amenity,healthcare,comuna,lat,lon
+318381821,node,Integramédica,clinic,clinic,,-33.6120271,-70.5760603
+330051401,node,Integramedica Tobalaba,clinic,clinic,Puente Alto,-33.5688879,-70.5569443
+668455176,node,Clínica Costanera,clinic,clinic,Providencia,-33.4255559,-70.6178673
+950843034,node,Cruz Roja Chilena El Monte,clinic,clinic,,-33.6795986,-70.9784926
+990116928,node,Integramédica Manquehue,clinic,clinic,Las Condes,-33.4108196,-70.5670131
+1034505275,node,CESFAM José Manuel Balmaceda,clinic,clinic,Pirque,-33.6350461,-70.5726177
+1118043087,node,Centro Medico Clínica Santa Maria,clinic,clinic,Lo Barnechea,-33.3576626,-70.5143847
+1278659100,node,Integramédica,clinic,clinic,,-33.5166786,-70.7176543
+1278732757,node,Integramédica,clinic,clinic,Huechuraba,-33.3662691,-70.6783403
+1503969687,node,Clínica Central,clinic,hospital,,-33.4464549,-70.6441072
+1686156671,node,CESFAM Talagante,clinic,clinic,Talagante,-33.6635121,-70.9291715
+2055969270,node,,clinic,,,-33.4175276,-70.7413917
+2838589219,node,Centro Médico La Reina - Clínica Santa María,clinic,clinic,La Reina,-33.4500779,-70.5704583
+3058138092,node,Clínica odontologica UDP,clinic,clinic,Santiago,-33.4499133,-70.6611506
+3113214572,node,Consultorio Carol Urzúa Ibáñez,clinic,clinic,Peñalolén,-33.4768736,-70.543159
+3481174039,node,Cesfam Ignacio Domeyko,clinic,clinic,Santiago,-33.4387766,-70.6724005
+3725765640,node,Centro Médico Santa Elena,clinic,clinic,La Cisterna,-33.5168474,-70.659101
+3823225786,node,Vida Integra,clinic,clinic,,-33.4463252,-70.6588662
+3882182222,node,Clínica Estética San Pascual,clinic,clinic,Las Condes,-33.4139208,-70.5809803
+3883484667,node,Cruz Roja Chilena Buin,clinic,,Buin,-33.7325484,-70.7426324
+3885322100,node,Clínica Dental,clinic,,Buin,-33.7310827,-70.7410221
+3885336838,node,Clínica Odontológica,clinic,,Buin,-33.7305902,-70.7381327
+4102780390,node,Laboratorios Médicos Santiago Centro,clinic,clinic,Santiago,-33.4378163,-70.648424
+4190095794,node,,clinic,clinic,,-33.430437,-70.6457367
+4398716397,node,CESFAM Arauco,clinic,,,-33.4681453,-70.6702274
+4411598793,node,Clini Salud,clinic,clinic,Providencia,-33.4180654,-70.6030152
+4422876244,node,GESMED,clinic,,Providencia,-33.427915,-70.622488
+4424022498,node,Centro Medico,clinic,clinic,,-33.430423,-70.6471833
+4426056122,node,Clínica Meds,clinic,,,-33.4229559,-70.5387901
+4433020322,node,Clínica del Pie,clinic,,San Bernardo,-33.5931033,-70.6996772
+4433197630,node,Red de Salud UC Christus,clinic,clinic,Lo Barnechea,-33.3528654,-70.5211117
+4433285020,node,Medisalud,clinic,,,-33.3544753,-70.7486381
+4433401876,node,Centro Medico,clinic,clinic,,-33.3557735,-70.730596
+4434637858,node,RedSalud,clinic,clinic,,-33.3683735,-70.7303968
+4436349193,node,Vidaintegra,clinic,clinic,Las Condes,-33.4164157,-70.600686
+4436570207,node,Clínica Oriente,clinic,clinic,Ñuñoa,-33.4552049,-70.5762336
+4442924651,node,Sonomed,clinic,,,-33.6065381,-70.5766958
+4442967449,node,Clínica Medica y Dental,clinic,clinic,,-33.6102723,-70.575949
+4443012370,node,Centro Salud,clinic,clinic,,-33.6124834,-70.5744839
+4444226160,node,Centro Medico y Dental Puente Alto,clinic,,,-33.6073707,-70.57362
+4444307842,node,Laboratorio Clínico,clinic,clinic,,-33.4431668,-70.6434264
+4444744542,node,Laboratorio Macromédica,clinic,clinic,San Bernardo,-33.5922403,-70.7024818
+4446190513,node,Alfamédica,clinic,,,-33.428496,-70.6549499
+4446260068,node,IntegraMédica,clinic,clinic,Santiago,-33.4414548,-70.652159
+4446473595,node,MyE Medical,clinic,,,-33.4994869,-70.5964138
+4448407645,node,Consulta Médica,clinic,,,-33.4362659,-70.6530684
+4453882782,node,Consalud,clinic,,Ñuñoa,-33.4538529,-70.6092938
+4454014512,node,Consulta Medica,clinic,,,-33.4372122,-70.6514734
+4455773555,node,Centro Médico y Dental Prontomed,clinic,,,-33.4150385,-70.7428598
+4456009008,node,Centro Ortopédico,clinic,clinic,Providencia,-33.4338796,-70.620099
+4456641542,node,Centro Médico y Dental Medicina Cubana,clinic,,,-33.4849214,-70.7672772
+4458147873,node,Consultas Medicas,clinic,clinic,,-33.5211416,-70.6005109
+4458164652,node,Centro Medico y Dental,clinic,,,-33.4293572,-70.7321087
+4458392466,node,Centro Médico y Dental,clinic,,,-33.4300717,-70.7403958
+4462153564,node,Clínica Dávila Maipú,clinic,clinic,Maipú,-33.5096186,-70.7581975
+4462380705,node,Clínico Astro,clinic,clinic,,-33.5035137,-70.7580547
+4462391198,node,Centro Medico y Dialisis Prodial LTDA,clinic,,,-33.4289629,-70.7663153
+4463786187,node,Multi Medical,clinic,,,-33.4971488,-70.7579635
+4464110577,node,Podología,clinic,,Ñuñoa,-33.4527202,-70.6142425
+4465535808,node,SionSalud,clinic,,,-33.5214199,-70.7694915
+4466657772,node,Clínica Bellolio,clinic,,,-33.5133717,-70.7555362
+4466658492,node,Clínica Bellolio,clinic,,,-33.5132444,-70.7545914
+4468362340,node,Consulta Medica de La Familia,clinic,clinic,,-33.435754,-70.7674357
+4469390647,node,Cemeslab,clinic,,,-33.4342593,-70.7664365
+4469390658,node,Centro Medico Cemeslab,clinic,,,-33.4343744,-70.7668835
+4469414401,node,Clínica Veterinaria,clinic,,,-33.4391017,-70.7525953
+4471712872,node,Centro Médico y Dental RedSalud,clinic,clinic,Providencia,-33.4250727,-70.6131696
+4473072600,node,Universal,clinic,,,-33.4443885,-70.7328001
+4474296878,node,Servimedic,clinic,,,-33.4756116,-70.543189
+4480396680,node,Polisalud,clinic,clinic,,-33.5383633,-70.5719485
+4482449500,node,Universal,clinic,,,-33.4713835,-70.5639535
+4488812889,node,Laboratorio metropolitana,clinic,clinic,Santiago,-33.4533572,-70.650058
+4494764335,node,Consulta Médica,clinic,clinic,La Cisterna,-33.5343771,-70.6633341
+4506833629,node,Clínica del Colon Columbia Vertebral,clinic,,,-33.3967504,-70.550756
+4514168990,node,Ortopedia Suiza,clinic,clinic,Peñalolen,-33.4870664,-70.5592613
+4515565146,node,,clinic,,,-33.4078779,-70.5548053
+4605824835,node,Centro Médico y Dental Sindicato SINAMI,clinic,,Providencia,-33.4280954,-70.6225451
+4653643475,node,Policlínico Genchi,clinic,clinic,Santiago,-33.4583411,-70.6377595
+4706012834,node,Integramédica,clinic,clinic,La Reina,-33.4532949,-70.5698713
+4785112421,node,Centro Médico Dávila Ñuñoa,clinic,clinic,Ñuñoa,-33.4543725,-70.6062588
+4815874433,node,ACHS,clinic,hospital,,-33.4868472,-70.6479945
+4825689921,node,Centro Medico y de Dialisis LTDA,clinic,,,-33.5324009,-70.6609067
+4856410324,node,Clínica Oftalmológica Providencia,clinic,clinic,Providencia,-33.4207989,-70.6115974
+4974419621,node,Kinefagleon,clinic,clinic,La Granja,-33.556571,-70.6231223
+5013274522,node,Clínica Bicentenario,clinic,clinic,,-33.4577424,-70.7014369
+5067721522,node,Inside Tattoo,clinic,clinic,Providencia,-33.4316533,-70.6162721
+5404555967,node,Cecosf Irene Frei Montalva,clinic,clinic,Pudahuel,-33.4027432,-70.8544617
+5583551497,node,Centro Oftalmológico Municipal,clinic,optometrist,,-33.533961,-70.6672467
+5645883555,node,CESFAM Santa Laura,clinic,clinic,,-33.5525139,-70.6888015
+5920962879,node,Clínica CELA Santiago Centro,clinic,clinic,Santiago,-33.4430123,-70.6495153
+5921435504,node,Clínica CELA Las Condes,clinic,clinic,Las Condes,-33.3828786,-70.5319353
+5959702409,node,IntegraMédica Maipú,clinic,clinic,Maipú,-33.5111093,-70.7575844
+6133704847,node,Clínica Calera de Tango,clinic,clinic,Calera de Tango,-33.6316142,-70.7568231
+6587243320,node,Centro de Diagnóstico CEDINTA,clinic,,,-33.5012622,-70.5928835
+6621452310,node,Clínica del Sol,clinic,clinic,,-33.5612508,-70.8278654
+6641864937,node,Clínica CELA Manquehue,clinic,clinic,Las Condes,-33.4122166,-70.5664566
+6644792888,node,Clínica CELA La Reina,clinic,clinic,La Reina,-33.4397627,-70.5361088
+6651764177,node,Clínica CELA,clinic,clinic,La Florida,-33.5162394,-70.5993874
+7026011685,node,Bionet S.A.,clinic,,,-33.4437059,-70.6324879
+7176094207,node,CESFAM Recreo,clinic,,,-33.5103591,-70.6491659
+7486128977,node,Integramédica,clinic,clinic,San Bernardo,-33.6312524,-70.7109026
+7539141388,node,VidaIntegra,clinic,clinic,,-33.3551824,-70.7281375
+7624248135,node,Clínica Le Ciel,clinic,clinic,Providencia,-33.419876,-70.6092226
+7638783414,node,Convatec Medical Care,clinic,clinic,,-33.4191849,-70.6091191
+7638803554,node,Clínica Somno,clinic,,,-33.4187713,-70.6090589
+8660290814,node,SAPU La Granja,,centre,,-33.5370799,-70.633394
+8660298357,node,Centro de Especialidades Médicas La Granja,,centre,La Granja,-33.5361208,-70.6339358
+8818646893,node,Apsa Salud,clinic,clinic,,-33.358832,-70.7470313
+9000136976,node,CESFAM Yalta San Joaquín,clinic,doctor,San Joaquín,-33.4786503,-70.6366066
+9001951628,node,UC Christus,clinic,clinic,Las Condes,-33.4153836,-70.5829873
+9082264350,node,Cruz Nacional,clinic,clinic,,-33.420284,-70.6561168
+9228564385,node,Integramédica,clinic,clinic,,-33.4175104,-70.6552738
+9953779769,node,RedSalud,clinic,clinic,,-33.4091817,-70.6605734
+10268974309,node,,clinic,,,-33.4123789,-70.6028435
+10719134027,node,Clínica Alemana,clinic,clinic,La Reina,-33.440957,-70.5362276
+10726889611,node,Clínica Meds,clinic,clinic,La Reina,-33.4401112,-70.5361522
+10992814872,node,IntegraMédica Alameda,clinic,clinic,Santiago,-33.4431409,-70.6454667
+11105954880,node,Centro Médico Red Salud,clinic,clinic,Independencia,-33.4247554,-70.6540306
+11172535584,node,CESFAM Padre Orellana,clinic,hospital,Santiago,-33.4663653,-70.6297342
+11186685241,node,CESFAM Salvador Bustos,clinic,clinic,Ñuñoa,-33.4663611,-70.5881188
+11205742616,node,CESFAM Padre Gerardo Whelan,clinic,clinic,Peñalolen,-33.4740005,-70.5742453
+11207962710,node,CESFAM Recoleta,clinic,yes,Santiago,-33.42384,-70.6457981
+11210547186,node,CESFAM Barros Luco,clinic,clinic,San Miguel,-33.4934909,-70.6573931
+11210589418,node,CESFAM Santa Anita,clinic,clinic,Lo Prado,-33.4391591,-70.7090685
+11210598676,node,CESFAM/ SAPU San Joaquín,clinic,clinic,San Jaoquín,-33.4867994,-70.6236359
+11210876835,node,CESFAM Julio Acuña Pinzón,clinic,clinic,Lo Espejo,-33.5226967,-70.6974858
+11218710505,node,CESFAM Maipo,clinic,clinic,Buin,-33.7346279,-70.7846017
+11222860635,node,CESFAM Doctor Adalberto Steeger,clinic,doctor,Cerro Navia,-33.4186867,-70.7410532
+11222889096,node,CESFAM Garín,clinic,doctor,Quinta Normal,-33.4304339,-70.7141744
+11222921308,node,CESFAM PudahuEl Estrella,clinic,doctor,Pudahuel,-33.436383,-70.7508828
+11223015423,node,CESFAM Doctor Francisco Boris Soler,clinic,doctor,Melipilla,-33.7013524,-71.2181933
+11223025438,node,CESFAM El Monte,clinic,doctor,El Monte,-33.6823691,-70.9859342
+11223027519,node,CESFAM San Pedro,clinic,doctor,San Pedro,-33.8947534,-71.455601
+11223027520,node,CESFAM Villa Alhué,clinic,doctor,Alhué,-34.0322288,-71.1001926
+11223053142,node,CESFAM Doctor Alberto Allende Jones,clinic,doctor,Talagante,-33.6698575,-70.9376127
+11284339296,node,CESFAM Modelo,clinic,clinic,San Ramón,-33.5197779,-70.642687
+11413570681,node,Integramédica,clinic,clinic,Las Condes,-33.4157724,-70.5397757
+11895176782,node,Clínica Santa María,clinic,clinic,Las Condes,-33.4090128,-70.5526648
+11942899860,node,Cosam Recoleta,clinic,clinic,Recoleta,-33.4046721,-70.6462356
+11942903030,node,Cosam Til Til,clinic,clinic,Tiltil,-33.0876833,-70.9214585
+11943167161,node,Cecosf Batuco,clinic,clinic,Lampa,-33.229906,-70.8125705
+11943197769,node,Sapu Irene Frei de Cid,clinic,clinic,Quilicura,-33.3656278,-70.746802
+11945086949,node,Cesfam Bicentenario Renca,clinic,clinic,renca,-33.397766,-70.7499467
+11945128731,node,Cesfam Dr. Gustavo Molina Guzmán,clinic,clinic,Pudahuel,-33.4581157,-70.7606138
+11945151554,node,Cesfam Dr Carlos Avendaño,clinic,clinic,Lo Prado,-33.4367003,-70.7405655
+11945191747,node,Cesfam Dr. Fernando Monckeberg,clinic,clinic,Peñaflor,-33.6099528,-70.871559
+11945553983,node,Cesfam San Manuel Melipilla,clinic,clinic,Melipilla,-33.7733845,-71.2577057
+11947864593,node,Cesfam Dr. Norman Voulliéme,clinic,clinic,Cerrillos,-33.4928983,-70.7197543
+11947877222,node,Cesfam Doctora Ana María Juricic,clinic,clinic,Maipu,-33.514037,-70.7968731
+11947942012,node,Cesfam Dr. Ivan Insunza,clinic,clinic,Maipú,-33.4842238,-70.7716036
+11948512235,node,Cecosf lo Errazuriz,clinic,clinic,Maipú,-33.4730555,-70.7250478
+11948565045,node,COSAM Lo Barnechea,clinic,clinic,Lo Barnechea,-33.3602114,-70.5069936
+11959203456,node,CESFAM Dr. José Manuel Balmaceda,clinic,clinic,Pirque,-33.6367791,-70.5754244
+11963015044,node,COSAM Pirque,clinic,clinic,Pirque,-33.6722564,-70.5323108
+12027000152,node,CESFAM Dra. Haydée López Cassou,clinic,clinic,,-33.5701772,-70.6671499
+12143313439,node,VidaIntegra,clinic,clinic,Santiago,-33.4416766,-70.6518765
+12233751036,node,Red Salud Apoquindo,clinic,clinic,,-33.4124461,-70.5810332
+12763160522,node,Clinica MEDS La Dehesa - Torre Nucleo Los Trapenses,clinic,clinic,,-33.3553563,-70.5397402
+12849630301,node,Unicof,clinic,,,-33.5177496,-70.6018091
+13158821455,node,Fast Clinic,clinic,clinic,San Bernardo,-33.5830072,-70.6764434
+13302541782,node,Mora Pavic,clinic,clinic,Huechuraba,-33.3649222,-70.6802251
+13370234524,node,Integramédica El Llano,clinic,clinic,San Miguel,-33.4856893,-70.6508174
+13602778654,node,Centro Médico Melipilla,clinic,clinic,,-33.683828,-71.2131334
+13771467249,node,Maytal,clinic,clinic,,-33.4567509,-70.7078722
+13771468745,node,,clinic,clinic,,-33.4569928,-70.7083025
+14143231131,node,Clínica Somno,clinic,clinic,Vitacura,-33.3995186,-70.5763039
+14386904601,node,Centro Quiropráctico Sport Pits,clinic,,,-33.4494303,-70.6233213
+41547819,way,Centro Médico Dávila Las Condes,clinic,clinic,Las Condes,-33.4165416,-70.6007615
+45331837,way,Clínica Plus Médica,clinic,clinic,Providencia,-33.4275809,-70.6195017
+46884651,way,Integramédica La Concepción,clinic,clinic,Providencia,-33.4244563,-70.6165743
+60777313,way,Centro de Salud Amengual de la Usach,clinic,clinic,,-33.4497492,-70.6839593
+61699542,way,Centro Médico y Profesional Las Lilas,clinic,clinic,Providencia,-33.4314442,-70.6082825
+95340294,way,CESFAM Laurita Vicuña,clinic,,,-33.5911656,-70.5952635
+96491478,way,Clínica Alemana La Dehesa,clinic,clinic,Lo Barnechea,-33.3549381,-70.5250549
+107908069,way,CESFAM Peñaflor,clinic,clinic,Peñaflor,-33.6090618,-70.8960412
+112183890,way,Cesfam Ossandón,clinic,clinic,La Reina,-33.4428873,-70.5444004
+113876558,way,Salud Alternativa,clinic,alternative,,-33.8078458,-70.7390491
+115512159,way,Mutual de Seguridad,clinic,clinic,Paine,-33.809707,-70.7421542
+124604396,way,CESFAM Colina,clinic,doctor,Colina,-33.2060942,-70.6704601
+147546481,way,CESFAM Doctor Raúl Moya,clinic,doctor,Hospital,-33.8684604,-70.7480233
+147709122,way,CESFAM Alto Jahuel,clinic,,,-33.7352663,-70.6841018
+152907976,way,Instituto de Salud Pública de Chile (ISP),clinic,clinic,Ñuñoa,-33.4633018,-70.6163906
+154084104,way,CESFAM Pueblo Lo Espejo,clinic,clinic,,-33.5346711,-70.6963809
+157755853,way,Centro Médico UC San Joaquín,clinic,hospital,San Joaquín,-33.4970631,-70.6149034
+166794122,way,CESFAM La Pincoya,clinic,doctor,,-33.3730654,-70.636961
+171314117,way,Cesfam Isla de Maipo,clinic,clinic,Isla de Maipo,-33.7490229,-70.9033472
+172598428,way,CESFAM Clotario Blest,clinic,,Maipu,-33.4902101,-70.7449289
+176262778,way,Policlínico Aníbal Ariztía,clinic,,,-33.4171256,-70.5331636
+177708296,way,Centro de Referencia de Salud de Maipú,clinic,clinic,Maipú,-33.5084339,-70.7715605
+193405725,way,CESFAM Juan Pablo II,clinic,clinic,,-33.5953711,-70.6218626
+220526208,way,Consultorio CESFAM Siervo de Dios Nicola D'Onofrio,clinic,,Vitacura,-33.3897625,-70.5548845
+231172995,way,CESFAM Bernardo Leighton,clinic,,Puente Alto,-33.5841962,-70.6043298
+234509765,way,Clínica Lo Curro,clinic,clinic,Vitacura,-33.3792529,-70.5827187
+240331939,way,CESFAM Presidenta Michelle Bachelet,clinic,doctor,Maipú,-33.5257262,-70.7677388
+242111217,way,Clínica Universidad de los Andes,clinic,clinic,santiago,-33.4072573,-70.5031993
+255809206,way,Centro de Referencia de Salud Doctor Salvador Allende Gossens,clinic,,Pudahuel,-33.4452878,-70.7411881
+265828167,way,Clínica El Bosque,clinic,,Providencia,-33.4282123,-70.5955626
+277709937,way,Cruz Roja San Miguel,clinic,clinic,San Miguel,-33.4919872,-70.6526717
+282064110,way,"Clínica NovaLight, Cirugía plástica",clinic,clinic,Providencia,-33.4240437,-70.6045915
+292669936,way,Clínica Oftalmológica,clinic,clinic,Providencia,-33.4234185,-70.6048159
+296684578,way,Centro de Salud Clini,clinic,clinic,Providencia,-33.4363551,-70.6259898
+296684582,way,Centro de Salud Clini,clinic,clinic,Providencia,-33.4364828,-70.6259445
+297288268,way,Sanasalud,clinic,clinic,Providencia,-33.4254313,-70.6120682
+300384020,way,Clínica Europa,clinic,clinic,Providencia,-33.4278703,-70.6110705
+301706378,way,Clínica Psicológica UDP,clinic,clinic,Santiago,-33.4504677,-70.6603827
+305805720,way,Centro Médico y Dental RedSalud,clinic,clinic,San Miguel,-33.5066361,-70.6549962
+305914582,way,CESFAM Santiago Occidente,clinic,,,-33.4656192,-70.7283859
+313588835,way,CESFAM/ SAPU Raúl Brañes,clinic,hospital,San Bernardo,-33.5987245,-70.6802591
+315607962,way,Policlínico Héctor García,clinic,,,-33.737805,-70.7413342
+319495632,way,CESFAM Villa Sur,clinic,clinic,Pedro Aguirre Cerda,-33.501692,-70.6808085
+319505756,way,CESFAM / SAPU - Centro de Salud Familiar Padre Pierre Dubois,clinic,clinic,,-33.4896322,-70.6760697
+319505915,way,CESFAM / SAPU - Centro de Salud Familiar Dr. Edgardo Enríquez Froedden,clinic,clinic,,-33.4801555,-70.6690347
+319652193,way,CESFAM Lo Valledor Norte,clinic,clinic,,-33.4881956,-70.6863666
+320970846,way,CESFAM / SAPU - Centrol de Salud Familiar Dr. Amador Neghme,clinic,clinic,,-33.5035639,-70.6761744
+331261514,way,Clínica Fundación Médica San Cristóbal,clinic,clinic,Vitacura,-33.3958509,-70.5830978
+340680973,way,Clinica Universidad de los Andes,clinic,clinic,,-33.4059976,-70.5036901
+352177169,way,CESFAM/ SAPU Villa O'Higgins,clinic,,Santiago,-33.5311771,-70.6044182
+386103347,way,Asociación Chilena de Seguridad ACHS,clinic,clinic,San Bernardo,-33.5863322,-70.7025872
+386398973,way,Cesfam Cardenal Silva Henríquez (Peñalolén Alto),clinic,clinic,Peñalolén,-33.470384,-70.5322019
+426457037,way,IntegraMédica Plaza Vespucio,clinic,clinic,La Florida,-33.5170577,-70.6011253
+436198167,way,Centro familiar Pablo Neruda,clinic,,Lo Prado,-33.4499895,-70.7302405
+444921720,way,Clínica Traumatológica Los Conquistadores,clinic,clinic,Providencia,-33.412864,-70.6079905
+444932779,way,Dirección de Salud,clinic,optometrist,,-33.2299254,-70.8127359
+444945348,way,C.E. Medico y Dental Puente Loreto,clinic,clinic,Santiago,-33.4337393,-70.6430222
+444980047,way,Quillay,clinic,yes,,-33.2850349,-70.6947093
+445060970,way,Clínica Los Pinos,clinic,clinic,,-33.2849432,-70.6786135
+445075804,way,Centro Médico Chicureo Clínica Las Condes,clinic,clinic,Colina,-33.2829859,-70.6512603
+445092960,way,RedSalud,clinic,clinic,,-33.3985213,-70.6721421
+445105930,way,Help,clinic,,,-33.4147196,-70.6727609
+445548570,way,CESFAM Bellavista Transitorio,clinic,clinic,La Florida,-33.5125558,-70.6003778
+446094601,way,Clínica Oftalmológica Ioares,clinic,clinic,San Bernardo,-33.5910193,-70.7010497
+446106569,way,Consultorio Raúl Cuevas,clinic,clinic,,-33.5976357,-70.7149235
+446150964,way,Centro Médico Quilicura,clinic,clinic,,-33.3686217,-70.7279376
+446183566,way,Cenin,clinic,,,-33.4160785,-70.6572678
+446188746,way,Centro de Trastornos del Movimiento,clinic,,,-33.4122145,-70.6542296
+446189819,way,Centro Medico y Dental,clinic,clinic,Quilicura,-33.3661514,-70.7231723
+446195299,way,CESFAM Presidente Salvador Allende,clinic,clinic,Quilicura,-33.3545077,-70.7380255
+446354511,way,Centralklinic,clinic,,Vitacura,-33.4016605,-70.5857869
+446354556,way,Medicenter,clinic,clinic,La Florida,-33.5159827,-70.5972591
+446359159,way,Clínica Cath,clinic,clinic,Providencia,-33.4417616,-70.6235691
+446373862,way,Centro de Salud San Ramón,clinic,,,-33.4947346,-70.5920483
+446403339,way,Diaverum,clinic,,,-33.5926307,-70.5788321
+446403344,way,,clinic,,,-33.5914734,-70.5790508
+446595269,way,Clínica Astra,clinic,,,-33.4072887,-70.6613324
+446610472,way,Clínica Nefrológica y de Diálisis,clinic,,,-33.4810042,-70.596309
+446875529,way,Centro de Salud Doctor Alejandro del Río,clinic,clinic,Puente Alto,-33.6068746,-70.5788524
+446890179,way,Centro Médico 27,clinic,clinic,,-33.5440861,-70.666633
+446890180,way,,clinic,,,-33.5439491,-70.6666286
+446899453,way,Centro Médico y Dental,clinic,,,-33.5321167,-70.6627362
+446920205,way,Centro Médico,clinic,clinic,,-33.6057598,-70.5774088
+446920207,way,Centro Médico Diagonal Sur,clinic,clinic,,-33.6059073,-70.5785061
+446921850,way,Clínica Orema,clinic,,Vitacura,-33.3884281,-70.5718479
+447095861,way,Diálisis CID,clinic,,Ñuñoa,-33.4579955,-70.6001309
+447263200,way,Clínica Oftalmológica Pasteur,clinic,clinic,Vitacura,-33.3880542,-70.5769876
+447270672,way,Porta Vitae,clinic,,Vitacura,-33.391846,-70.5800459
+447337226,way,Centro Médico y Dental S.A.H.,clinic,,,-33.4611174,-70.6198196
+447571189,way,Clínica Indisa - Centro Médico Los Españoles,clinic,clinic,Providencia,-33.4209889,-70.6165453
+447614371,way,NeoVida,clinic,clinic,Macul,-33.4930123,-70.5995153
+447720562,way,Laboratorio Clínico Comunal de Exámenes,clinic,clinic,,-33.5924693,-70.7071989
+447727824,way,Vida Integra,clinic,clinic,Providencia,-33.4207502,-70.6070734
+447737534,way,Integramédica Santa Lucía,clinic,clinic,San Bernardo,-33.5924736,-70.7021003
+447742505,way,,clinic,clinic,,-33.5909621,-70.7007775
+448177744,way,Clínica San Miguel,clinic,,,-33.4902228,-70.6485184
+448183548,way,Centro de Salud Doctor Arturo Baeza Goni,clinic,,,-33.4918574,-70.6332086
+448191885,way,CMT,clinic,clinic,,-33.4478217,-70.6373316
+448211844,way,Centro de Salud Las Rejas,clinic,clinic,,-33.4578707,-70.7063385
+448329576,way,Centro de Rehabilitación Infantil del Ejército,clinic,,Providencia,-33.4385383,-70.6134677
+448340282,way,Clínica Sierra Bella,clinic,clinic,,-33.4581912,-70.6369256
+448365985,way,Mega Salud,clinic,clinic,Santiago,-33.4446614,-70.6576698
+448436973,way,Doctora Yaisy Picrin D.,clinic,clinic,Las Condes,-33.4241293,-70.5915787
+448517230,way,Lifante,clinic,,,-33.4573594,-70.6332277
+448567705,way,Centro Médico,clinic,clinic,,-33.6672851,-70.928991
+448569732,way,Centro Salud Libertad,clinic,clinic,,-33.6657666,-70.9328187
+448572593,way,Maipo Salud,clinic,clinic,,-33.6660488,-70.9288613
+448679113,way,Consulta Oriental,clinic,clinic,,-33.5642924,-70.8027391
+448717729,way,Asociación Chilena de Seguridad (ACHS),clinic,clinic,,-33.5042532,-70.7568572
+448726063,way,Clínica Juan Pablo II,clinic,clinic,,-33.4640723,-70.642326
+448733452,way,Centro de Salud Maipú,clinic,clinic,Maipú,-33.5046079,-70.7576791
+448845248,way,Fonasa,clinic,,,-33.5113559,-70.6110644
+448858008,way,Centro Médico Unión,clinic,clinic,,-33.6651,-70.9270042
+448863951,way,Centro Medico y Dental,clinic,clinic,,-33.6662129,-70.932647
+449282485,way,Centro Médico Peñaflor,clinic,,,-33.6107691,-70.8719412
+449420063,way,Centro Médico del Hospital del Profesor,clinic,clinic,,-33.5050643,-70.7564715
+449465939,way,Centro de Salud Provisam,clinic,,Providencia,-33.4464997,-70.6141906
+449465944,way,Lifextension,clinic,,Providencia,-33.4455878,-70.6144034
+449478300,way,CESFAM Doctor Leng,clinic,clinic,Providencia,-33.4314464,-70.6189719
+449565166,way,Podología,clinic,,,-33.5293401,-70.7707757
+449606559,way,San Victor,clinic,,,-33.6094485,-70.9044229
+449716302,way,Integral Podologico,clinic,clinic,,-33.4463488,-70.654708
+449729512,way,Clinic Bellolio,clinic,,,-33.5121536,-70.7555178
+449731510,way,Centro Clínico,clinic,clinic,,-33.5136473,-70.7630671
+449940026,way,Clínica Nefrológica Padre Hurtado,clinic,,,-33.5044578,-70.722121
+449960871,way,Clínica Edelweiss,clinic,,Providencia,-33.4384577,-70.6183094
+450224398,way,Kine Treat,clinic,,Providencia,-33.4341945,-70.6193904
+450297502,way,Dialisis La Reina,clinic,,La Reina,-33.4520323,-70.5598468
+450385909,way,Centro Médico y Dental,clinic,,,-33.4619322,-70.7049128
+450399533,way,Clínica Los Tiempos,clinic,clinic,La Reina,-33.4600121,-70.5687126
+450436722,way,Centro Medico SEM,clinic,clinic,,-33.4310654,-70.6939242
+450674244,way,Clínica Sur Este,clinic,clinic,,-33.5463667,-70.5884789
+450676259,way,Comed,clinic,,,-33.5309556,-70.5944717
+450812207,way,Vida Integra,clinic,clinic,,-33.5130631,-70.6580448
+450891382,way,Centro Kero La Reina,clinic,alternative,La Reina,-33.4384147,-70.5685641
+451087458,way,CESFAM/ SAPU Santo Tomás,clinic,,,-33.5569838,-70.6165642
+451180409,way,Centro Cienfuegos,clinic,yes,,-33.5517579,-70.5643138
+451191425,way,CESFAM/ SAPU Los Quillayes,clinic,,,-33.5604021,-70.6059616
+451213956,way,Centro Médico Panay,clinic,clinic,,-33.5363416,-70.5727653
+451378046,way,Clínica Terapia Oriental,clinic,clinic,,-33.4043162,-70.5662312
+451402235,way,Terré,clinic,clinic,Las Condes,-33.4028185,-70.5626266
+451444430,way,Centro Médico Achs Salud,clinic,clinic,Las Condes,-33.4061362,-70.5606409
+452574930,way,Centro de Medicina,clinic,,,-33.5501198,-70.5927279
+452743659,way,Centro Medico Goycolea,clinic,,,-33.5438502,-70.6462837
+452751697,way,Espacio de Salud,clinic,,,-33.5416896,-70.658419
+454328932,way,Red Salud La Florida,clinic,clinic,La Florida,-33.5256154,-70.597764
+454526763,way,Grupo Medical,clinic,,La Reina,-33.4521982,-70.5436091
+454966013,way,Centro de Salud Familiar (CESFAM) La Faena,clinic,doctor,Peñalolén,-33.4679948,-70.5559301
+455145343,way,Urgencias Dentales,clinic,clinic,,-33.5480728,-70.6704922
+478160864,way,CESFAM Doctor Hernán Alessandri,clinic,clinic,Providencia,-33.4443848,-70.6203876
+524652177,way,Vitasalud,clinic,clinic,Vitacura,-33.3839989,-70.5528196
+526887902,way,CESFAM Los Bajos de San Agustín,clinic,hospital,Calera de Tango,-33.6259595,-70.7823825
+527635115,way,CESFAM Erasmo Escala,clinic,doctor,Santiago,-33.4454758,-70.6733028
+527667036,way,Clínica MEDS Calera de Tango,clinic,clinic,,-33.6327285,-70.7399644
+538383617,way,Clínica Oncológica Iram,clinic,,Vitacura,-33.4013531,-70.5877113
+538383621,way,Ensalud,clinic,,Vitacura,-33.4026597,-70.5873082
+539436284,way,Instituto Oftalmológico Puerta del Sol,clinic,clinic,Las Condes,-33.4123875,-70.5780791
+544053272,way,Integramédica Barcelona,clinic,clinic,Providencia,-33.4246118,-70.6104395
+546181257,way,Clínica Oftalmológica 20/20,clinic,clinic,Las Condes,-33.4176776,-70.5849302
+555274743,way,Centro Oftalmológico LASER,clinic,clinic,Las Condes,-33.4179641,-70.5849107
+555726711,way,CESFAM Doctor Miguel Solar,clinic,hospital,Paine,-33.8049108,-70.7410435
+563654608,way,Clínica Neurológica Fundación San Pedro,clinic,clinic,Calera de Tango,-33.6142574,-70.8171411
+570566109,way,Clínica RedSalud Providencia,clinic,clinic,Providencia,-33.434499,-70.6257684
+573340100,way,Cecosf Dragones De La Reina,clinic,clinic,La Reina,-33.4605237,-70.5620172
+578685228,way,Vacunatorio Internacional Bio Salud,clinic,clinic,Providencia,-33.4208589,-70.6049213
+580591290,way,Centro Referencia Salud Hospital Provincia Cordillera,clinic,hospital,Puente Alto,-33.6140968,-70.5987314
+584023991,way,CESFAM Adriana Madrid de Costabal,clinic,doctor,María Pinto,-33.5170797,-71.1249417
+587557073,way,CESFAM Lo Amor,clinic,,Quinta Normal,-33.4176885,-70.7173342
+589549242,way,Integramédica Barcelona (Torre 2),clinic,clinic,Providencia,-33.4248526,-70.610707
+589552666,way,CESFAM Nº1 Ramón Corbalán Melgarejo,clinic,doctor,Santiago,-33.4554799,-70.6527911
+589555294,way,Integramédica San Miguel,clinic,hospital,San Miguel,-33.4899767,-70.6520321
+595118960,way,SUM DGAC,clinic,clinic,,-33.3923333,-70.7907016
+604384336,way,Centro Médico Manuel Montt,clinic,clinic,Providencia,-33.4323216,-70.6184602
+606519605,way,Cecosf Villa Francia,clinic,clinic,Estación Central,-33.4748629,-70.7154367
+609313393,way,Clínica MEDS,clinic,clinic,Las Condes,-33.429933,-70.5851754
+614515071,way,Centro Médico Red Salud Arauco,clinic,clinic,Las Condes,-33.4025015,-70.5783263
+614569167,way,CESFAM Madre Teresa de Calcuta,clinic,clinic,,-33.6145207,-70.5525406
+614968833,way,Consultorio Mariela Salgado,clinic,yes,Lo Espejo,-33.5074542,-70.6942041
+618568232,way,Cesfam El Aguilucho,clinic,clinic,Providencia,-33.4426597,-70.5970899
+621494348,way,Cesfam Florencia,clinic,clinic,Melipilla,-33.6823556,-71.2344897
+622841307,way,Centro Medico CLC - Peñalolén,clinic,clinic,Peñalolén,-33.4898124,-70.5447723
+629753469,way,CESFAM Doctor Carlos Lorca Tobar,clinic,doctor,El Bosque,-33.5541529,-70.6667965
+630680487,way,CESFAM Cóndores de Chile,clinic,hospital,El Bosque,-33.5616027,-70.674674
+634980740,way,Consultorio Calera de Tango,clinic,clinic,Calera de Tango,-33.6360089,-70.8110198
+637361043,way,CESFAM/ SAPU Padre Vicente Irarrázaval,clinic,hospital,,-33.472813,-70.6919275
+637977394,way,CESFAM Bellavista,clinic,clinic,,-33.5184869,-70.6020067
+640736520,way,CESFAM/ SAPU Pablo de Rokha,clinic,hospital,La Pintana,-33.5766821,-70.6497957
+643999377,way,Clínica WLK,clinic,clinic,Providencia,-33.4242129,-70.6046334
+656377079,way,Centro Medico Mediccare,clinic,clinic,,-33.8562613,-70.7680683
+663063881,way,Instituto Médico Cardiovascular - IMEC,clinic,clinic,Providencia,-33.4198569,-70.61492
+665211349,way,CESFAM Doctor José Symon Ojeda,clinic,hospital,Conchali,-33.3782993,-70.6923208
+703228305,way,CESFAM Vista Hermosa,clinic,hospital,Puente Alto,-33.6103776,-70.5245149
+712562667,way,CESFAM Juan Pablo II,clinic,doctor,,-33.4567979,-70.5326048
+726001416,way,Clínica Institucional PDI,clinic,clinic,Ñuñoa,-33.4530802,-70.5910766
+732238645,way,CESFAM Santa Julia,clinic,clinic,,-33.4764241,-70.5928661
+755071665,way,Centro Médico y Clínico Policenter 2,clinic,clinic,Puente Alto,-33.6109886,-70.5740242
+776285807,way,Cesfam Lo Franco,clinic,clinic,,-33.4159681,-70.6965815
+783758213,way,Centro Médico Clínica Alemana de Chicureo,clinic,clinic,Colina,-33.2854975,-70.6511635
+800622652,way,Clínica La Parva,clinic,,Las Condes,-33.3709159,-70.5090053
+804787867,way,CESFAM Lo Hermida,clinic,clinic,Peñalolen,-33.4771126,-70.5628516
+807922775,way,CESFAM/ SAPU La Florida,clinic,doctor,La Florida,-33.5146673,-70.5858322
+808663735,way,Medicenter,clinic,clinic,,-33.6040499,-70.5765373
+808704438,way,Vida Integra,clinic,clinic,,-33.6057508,-70.5777693
+810387633,way,Centro Médico y Dental RedSalud,clinic,clinic,Ñuñoa,-33.4544721,-70.6072058
+810407846,way,Fundación Oftalmológica Clínica Los Andes,clinic,,Vitacura,-33.3953614,-70.5729021
+812572898,way,Consultorio de Salud Doctor Francisco Boris Soler,clinic,clinic,,-33.7003849,-71.2183075
+812601970,way,CESFAM Marta Ugarte Román,clinic,clinic,Quilicura,-33.3693009,-70.7317849
+813069071,way,Centro Médico y Dental RedSalud,clinic,,,-33.5118554,-70.7561099
+813130467,way,Centro Médico y Dental RedSalud,clinic,clinic,,-33.5942851,-70.7112524
+816360448,way,CESFAM Doctor Salvador Allende Gossens,clinic,hospital,Maipú,-33.5526481,-70.7646769
+817719989,way,CESFAM/ SAPU Cardenal Raúl Silva Henríquez,clinic,,,-33.6279344,-70.6164227
+818843618,way,Centro de Especialidades San Lázaro,clinic,clinic,,-33.6186443,-70.5873876
+819315869,way,Nueva Clínica Madre e Hijo,clinic,clinic,,-33.4647507,-70.642821
+824067320,way,Cesfam Apoquindo,clinic,clinic,Las Condes,-33.4006502,-70.5642278
+830723606,way,Centro Médico y Dental RedSalud,clinic,,,-33.5256701,-70.5981901
+831175368,way,Centro Médico y Dental RedSalud Puente Alto,clinic,clinic,Puente Alto,-33.5729788,-70.5825092
+856165853,way,Somedica,clinic,clinic,Providencia,-33.4126204,-70.6076828
+888507250,way,Estación Médica San Emilio,clinic,clinic,Santiago,-33.4544733,-70.6647453
+903988892,way,Cruz Roja Chilena,clinic,clinic,Puente Alto,-33.6108907,-70.5742163
+909201233,way,CESFAM Matta Sur,clinic,doctor,Santiago,-33.4692136,-70.6458305
+910549925,way,CESFAM Juanita Aguirre,clinic,hospital,Conchali,-33.3704728,-70.6830176
+934447700,way,CESFAM La Granja,clinic,clinic,La Granja,-33.5366406,-70.6336649
+934449914,way,CECOSF Millalemu,doctors,centre,La Granja,-33.5458668,-70.6134055
+934452979,way,CESFAM Malaquías Concha,clinic,doctor,La Granja,-33.5276253,-70.6212754
+953182462,way,CESFAM El Manzano,clinic,clinic,,-33.591193,-70.6662707
+954455998,way,CESFAM Lo Barnechea,clinic,doctor,,-33.3518457,-70.5098886
+956951096,way,Diaverum,clinic,clinic,Melipilla,-33.6900031,-71.2146399
+956951098,way,Clínica San Agustín,clinic,clinic,Melipilla,-33.6864789,-71.2133759
+956951099,way,Centro Médico San Agustín,clinic,clinic,Melipilla,-33.6861001,-71.2129546
+964048744,way,CESFAM Doctor Luis Ferrada Urzúa,clinic,clinic,,-33.4731905,-70.7558448
+971757671,way,CESFAM Irene Frei de Cid,clinic,clinic,,-33.3658433,-70.7465945
+972436296,way,CESFAM/ SAPU Clara Estrella,clinic,clinic,Lo Espejo,-33.5149401,-70.6761519
+976497508,way,CESFAM Rosita Renard,clinic,clinic,,-33.4692331,-70.6028862
+986054340,way,CESFAM Las Torres,clinic,clinic,Peñalolen,-33.503893,-70.5781416
+995889388,way,Centro del Niño Clínica Alemana,clinic,clinic,,-33.356048,-70.5251428
+1009657094,way,Vacunatorio Municipal Plaza Cívica,clinic,clinic,,-33.4898533,-70.6658425
+1024339084,way,Hospital Clínico IST,clinic,clinic,,-33.4762169,-70.6514572
+1040347129,way,CESFAM Huamachuco,clinic,doctor,Renca,-33.3912617,-70.6990143
+1043102192,way,ACHS Centro Vespucio Oeste,clinic,clinic,Quilicura,-33.3767856,-70.7510539
+1050086604,way,CESFAM Pudahuel Poniente,clinic,clinic,,-33.4474381,-70.7630299
+1054331610,way,Policlínico Tantauco,clinic,clinic,El Bosque,-33.5558654,-70.6753399
+1076674976,way,Centro de Innovación en Salud Áncora San Francisco,clinic,hospital,Puente Alto,-33.5729477,-70.5839188
+1085232412,way,Apsa Salud,clinic,clinic,Quilicura,-33.3690096,-70.7311942
+1088179718,way,Centro Traumatológico y Especialidades Médicas,clinic,clinic,Quilicura,-33.3688719,-70.7282161
+1097563262,way,CESFAM Juan Pablo II de Padre Hurtado,clinic,doctor,Padre Hurtado,-33.5755458,-70.8002867
+1103691775,way,Clínica Colonial,clinic,clinic,Huechuraba,-33.3892572,-70.6215276
+1125064989,way,CESFAM Violeta Parra Sandoval,clinic,clinic,Pudahuel,-33.4569201,-70.7427548
+1129346398,way,CESFAM/ SAPU Santiago de la Nueva Extremadura,clinic,clinic,La Pintana,-33.5889637,-70.6186359
+1131313618,way,Cesfam La Islita,clinic,hospital,Isla De Maipo,-33.7346255,-70.8618366
+1131825720,way,CESFAM Doctor Juan Petrinovic,clinic,hospital,Recoleta,-33.384455,-70.6448979
+1133843733,way,CESFAM Doctor Hernán Urzúa Merino,clinic,clinic,Renca,-33.4115474,-70.728454
+1149681867,way,CESFAM Orlando Letelier,clinic,doctor,El Bosque,-33.5779961,-70.677965
+1149802019,way,CESFAM Doctor Salvador Allende,clinic,clinic,San Ramón,-33.5328143,-70.6426324
+1151931751,way,Liga Chilena contra la Epilepsia,clinic,clinic,Santiago,-33.4452347,-70.666578
+1162464142,way,Mutual de Seguridad,clinic,clinic,,-33.3646734,-70.7017127
+1163742210,way,Integramédica,clinic,clinic,,-33.4523365,-70.6827052
+1166247035,way,Clinica Santa Maria Vitacura,clinic,clinic,Vitacura,-33.3986551,-70.585766
+1168166262,way,Centro Médico Santa Lucía,clinic,clinic,Santiago,-33.4421432,-70.6418352
+1168791706,way,CESFAM Víctor Castro Wiren,clinic,clinic,,-33.3524685,-70.6770386
+1171264957,way,Centro Médico Monseñor Carlos Casanueva,clinic,clinic,Santiago,-33.4424197,-70.6407855
+1173846318,way,CESFAM Doctor Lucas Sierra,clinic,clinic,,-33.3888824,-70.6713217
+1175343343,way,Clínica Indisa Centro Médico de Diálisis,clinic,clinic,,-33.4194909,-70.6163171
+1180535944,way,CESFAM/ SAPU Juan Pablo II,clinic,hospital,,-33.5844792,-70.6921348
+1181224091,way,Cecosf Bueras,clinic,clinic,Maipú,-33.4964589,-70.7629975
+1182950587,way,CESFAM Manuel Bustos Huerta,clinic,clinic,Quilicura,-33.3543085,-70.7202102
+1188129184,way,Centro de Salud Ancora San Francisco,clinic,clinic,,-33.5728157,-70.5838622
+1193056222,way,CESFAM Padre Joan Alsina,clinic,clinic,San Bernardo,-33.6140929,-70.6977993
+1194115507,way,CESFAM Esmeralda,clinic,clinic,,-33.1841088,-70.6532695
+1195944830,way,Cesfam Cerro Navia,clinic,clinic,Cerro Navia,-33.419327,-70.7506508
+1197172694,way,CESFAM Juan Pablo II,clinic,clinic,,-33.2832028,-70.7578206
+1199994427,way,CESFAM Quinta Bella,clinic,clinic,Recoleta,-33.4030079,-70.6345973
+1199994464,way,CESFAM Doctor Patricio Hevia Rivas,clinic,clinic,,-33.4103084,-70.6312358
+1199994476,way,CESFAM Salvador Allende Gossens,clinic,clinic,Huechuraba,-33.3632622,-70.6329836
+1205668647,way,CESFAM Flor Fernández,clinic,doctor,La Pintana,-33.5854482,-70.6362859
+1211249907,way,CESFAM Las Mercedes,clinic,,Estación Central,-33.4521146,-70.7038142
+1222110300,way,Clínica San Andrés,clinic,clinic,Providencia,-33.4447756,-70.6222228
+1224893567,way,CESFAM Doctor Mario Salcedo,clinic,doctor,El Bosque,-33.5819665,-70.6686655
+1224893592,way,CESFAM San Rafael,clinic,clinic,La Pintana,-33.5796309,-70.6391192
+1226272657,way,CESFAM-SAPU Eduardo Frei Montalva,clinic,hospital,La Cisterna,-33.5389624,-70.6623863
+1228298815,way,Cosam Estación Central,clinic,clinic,Estación Central,-33.4656178,-70.6935373
+1228754274,way,CESFAM Doctor Arturo Albertz,clinic,doctor,,-33.4333306,-70.7317037
+1228975220,way,CESFAM/ SAPU Karol Wojtyla,clinic,clinic,Puente Alto,-33.6260272,-70.6257175
+1229195966,way,CESFAM/ SAPU Confraternidad,clinic,clinic,San Bernardo,-33.5897439,-70.682891
+1229196053,way,Cesfam/ SAPU Gabriela Mistral,clinic,doctor,,-33.5515905,-70.6407468
+1234768057,way,Clínica Merced,clinic,clinic,Providencia,-33.4441585,-70.6268639
+1236064095,way,CESFAM Andes,clinic,clinic,Quinta Normal,-33.4342666,-70.6930776
+1236947546,way,CESFAM Doctor Raúl Yazigi,clinic,clinic;doctor,Lo Prado,-33.4518195,-70.715973
+1272611559,way,CESFAM Doctor Agustín Cruz Melo,clinic,clinic,Independencia,-33.415254,-70.6569728
+1278364854,way,LaraMed,clinic,clinic,Lampa,-33.2942001,-70.8685136
+1287745763,way,Cesfam Batuco,clinic,clinic,Lampa,-33.2416009,-70.8141558
+1287768043,way,Cesfam Huertos Familiares,clinic,clinic,,-33.1357468,-70.7994585
+1287782149,way,Cosam Lampa- Batuco,clinic,clinic,Lampa,-33.2856111,-70.8855953
+1288112254,way,Cecosf María Salas,clinic,clinic,Curacavi,-33.4555856,-71.0288472
+1312063355,way,CESFAM José Alvo,clinic,,La Florida,-33.5571848,-70.581904
+1312063356,way,CESFAM/ SAPU Doctor Maffioletti,clinic,doctor,La Florida,-33.5602654,-70.5785209
+1313834519,way,CESFAM Renca,clinic,clinic,Renca,-33.4037035,-70.7099819
+1315853240,way,Clínica Cruz Nacional,clinic,clinic,Maipú,-33.5109,-70.7563906
+1316022317,way,Cesfam La Reina,clinic,clinic,,-33.1888083,-70.6747453
+1316029961,way,CESFAM Santa Amalia,clinic,,,-33.543732,-70.5928366
+1353228249,way,Asociación Chilena de Seguridad Quilicura,clinic,clinic,Quilicura,-33.3385336,-70.7088011
+1383774807,way,CESFAM Salvador Bustos,clinic,clinic,Ñuñoa,-33.4647425,-70.5894824
+1422491570,way,CESFAM Eduardo Frei Montalva,clinic,yes,La Cisterna,-33.5364611,-70.6608882
+1475030606,way,CESFAM Alberto Bachelet Martínez,clinic,clinic,,-33.3944967,-70.65834
+1481235127,way,Cesfam Cardenal Raúl Silva Henríquez,clinic,,,-33.4290087,-70.7711149
+1502059976,way,CESFAM Feliz de Amesti,clinic,clinic,Macul,-33.5014037,-70.59388
+1502059977,way,CESFAM Félix de Amesti,clinic,clinic,Macul,-33.5040113,-70.5971802
+1518729570,way,Centro de Salud Familiar N° 5,clinic,clinic,Santiago,-33.4511208,-70.6736991
+1524148563,way,CESFAM Doctor Lucas Sierra,clinic,clinic,,-33.3886466,-70.6714449
+1584504328,way,Centro Médico y Clínico Policenter,clinic,clinic,Puente Alto,-33.6104926,-70.5735361
