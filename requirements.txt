@@ -1,5 +1,3 @@
-# Reemplace cada versión por la que imprime la PRIMERA celda de código de su notebook E1.
-# Ejemplo de formato (NO use estos números si los suyos son distintos):
 numpy==2.4.6
 pandas==2.2.3
 requests==2.32.4
